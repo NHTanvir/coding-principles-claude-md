@@ -1,0 +1,9 @@
+{
+  "name": "coding-principles",
+  "version": "0.1.0",
+  "description": "Karpathy-style coding principles as a Claude Code skill: think before coding, simplicity first, surgical changes, goal-driven execution, verify before done.",
+  "author": { "name": "NHTanvir" },
+  "repository": "https://github.com/NHTanvir/coding-principles-claude-md",
+  "license": "MIT",
+  "keywords": ["claude-md", "coding-guidelines", "karpathy"]
+}
