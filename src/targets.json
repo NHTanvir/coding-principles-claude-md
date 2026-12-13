@@ -1,0 +1,23 @@
+{
+  "targets": {
+    "claude": { "path": "CLAUDE.md", "reader": "Claude Code" },
+    "codex": { "path": "AGENTS.md", "reader": "Codex CLI, OpenCode, Copilot coding agent and other AGENTS.md readers" },
+    "gemini": { "path": "GEMINI.md", "reader": "Gemini CLI" },
+    "cursor": {
+      "path": ".cursor/rules/coding-principles.mdc",
+      "reader": "Cursor",
+      "frontmatter": {
+        "description": "Coding principles: think first, keep it simple, make surgical changes, verify.",
+        "alwaysApply": true
+      }
+    },
+    "copilot": { "path": ".github/copilot-instructions.md", "reader": "GitHub Copilot" }
+  },
+  "skill": {
+    "path": "skills/coding-principles/SKILL.md",
+    "frontmatter": {
+      "name": "coding-principles",
+      "description": "Use when writing, changing or reviewing code. Think before coding, keep the change simple and surgical, define a checkable goal and verify before saying done."
+    }
+  }
+}

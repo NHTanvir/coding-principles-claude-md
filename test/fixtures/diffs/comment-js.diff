@@ -1,0 +1,8 @@
+diff --git a/src/app.js b/src/app.js
+index 1111111..2222222 100644
+--- a/src/app.js
++++ b/src/app.js
+@@ -12 +12,2 @@ export function load() {
+-// load the config
++// Load the configuration file.
++// It must exist before start-up.
