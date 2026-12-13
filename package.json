@@ -1,0 +1,34 @@
+{
+  "name": "coding-principles-claude-md",
+  "version": "0.1.0",
+  "description": "Karpathy's four coding principles as a safe, idempotent block for CLAUDE.md, AGENTS.md, GEMINI.md, Cursor and Copilot, plus a diff check.",
+  "type": "module",
+  "bin": {
+    "coding-principles": "bin/coding-principles.mjs"
+  },
+  "files": [
+    "bin/",
+    "lib/",
+    "src/",
+    "dist/",
+    "skills/"
+  ],
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "build": "node bin/coding-principles.mjs build",
+    "test": "node --test \"test/*.test.mjs\"",
+    "lint:md": "markdownlint-cli2"
+  },
+  "devDependencies": {
+    "markdownlint-cli2": "0.24.2"
+  },
+  "keywords": ["claude-md", "agents-md", "claude-code", "cursor-rules", "copilot-instructions", "gemini-cli", "codex-cli", "karpathy", "coding-guidelines"],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/NHTanvir/coding-principles-claude-md.git"
+  },
+  "license": "MIT",
+  "author": "NHTanvir"
+}
