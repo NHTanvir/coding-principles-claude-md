@@ -1,0 +1,7 @@
+diff --git a/tools/report.py b/tools/report.py
+index 1111111..2222222 100644
+--- a/tools/report.py
++++ b/tools/report.py
+@@ -4 +4 @@ import sys
+-# helper
++# Helper that prints the report.

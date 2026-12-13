@@ -1,0 +1,10 @@
+diff --git a/src/app.js b/src/app.js
+index 1111111..2222222 100644
+--- a/src/app.js
++++ b/src/app.js
+@@ -3 +3 @@ function main() {
+-  return  total;
++  return total;
+@@ -9,0 +10,2 @@ function main() {
++
++
