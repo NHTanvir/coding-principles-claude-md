@@ -1,0 +1,14 @@
+{
+  "hooks": {
+    "Stop": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "npx --yes github:NHTanvir/coding-principles-claude-md check-diff 1>&2 || exit 2"
+          }
+        ]
+      }
+    ]
+  }
+}

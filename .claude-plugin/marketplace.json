@@ -1,0 +1,11 @@
+{
+  "name": "coding-principles-claude-md",
+  "owner": { "name": "NHTanvir" },
+  "plugins": [
+    {
+      "name": "coding-principles",
+      "source": "./",
+      "description": "Karpathy-style coding principles skill for Claude Code."
+    }
+  ]
+}
